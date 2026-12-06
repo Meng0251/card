@@ -1,0 +1,18 @@
+{
+  "schema": "HOLO_CITY_FEED_V1",
+  "cityCode": "CITY-NORTH-01",
+  "cards": [
+    { "id": "K1", "name": "城崎諾亞", "rarity": "SR", "image": "01.jpg" },
+    { "id": "K2", "name": "星街彗星", "rarity": "SR", "image": "02.jpg" },
+    { "id": "K3", "name": "城崎諾亞", "rarity": "SSR", "image": "03.jpg" },
+    { "id": "K4", "name": "刻律德菈", "rarity": "R", "image": "04.jpg" },
+    { "id": "K5", "name": "橘雪莉", "rarity": "SSR", "image": "05.jpg" },
+    { "id": "K6", "name": "橘雪莉", "rarity": "SR", "image": "06.jpg" },
+    { "id": "K7", "name": "橘雪莉", "rarity": "LR", "image": "07.jpg" },
+    { "id": "K8", "name": "櫻羽艾瑪&二階堂希羅", "rarity": "SSR", "image": "08.jpg" },
+    { "id": "K9", "name": "櫻羽艾瑪&二階堂希羅", "rarity": "SR", "image": "09.jpg" },
+    { "id": "K10", "name": "火花", "rarity": "N", "image": "10.jpg" },
+    { "id": "K11", "name": "櫻羽艾瑪", "rarity": "R", "image": "11.jpg" },
+    { "id": "K12", "name": "初音未來", "rarity": "SSR", "image": "12.jpg" }
+    ]
+}
